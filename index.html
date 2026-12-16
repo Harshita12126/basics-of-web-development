@@ -1,51 +1,161 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My First Webpage</title>
+    <title>My Personal Portfolio</title>
 
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS file -->
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <h1>Welcome to My Webpage</h1>
-        <p>Learning the Basics of Web Development</p>
+    <header id="home">
+        <h1>Hi, I'm Harshita Taru</h1>
+        <p>IT Engineering Student | Web Development Enthusiast</p>
     </header>
 
-    <section class="content">
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
 
-        <h2>About HTML</h2>
 
-        <p>
-            HTML is used to create the structure
-            of a website. It contains headings,
-            paragraphs, images and links.
-        </p>
+        <button id="themeToggle" type="button">
+    🌙 Dark Mode
+</button>
+    </nav>
 
-        <h2>My Favourite Image</h2>
+    <main>
 
-        <img src="https://picsum.photos/500/250"
-             alt="Sample nature image">
+        <section id="about">
+            <h2>About Me</h2>
 
-        <h2>Useful Website</h2>
+            <img src="professional profile .jpeg"
+                 alt="Profile photograph of Harshita Taru">
 
-        <a href="https://www.google.com" target="_blank">
-            Visit Google
-        </a>
+            <p>
+                I am an Information Technology engineering student
+                passionate about web development and problem-solving.
+                I have hands-on experience with HTML, CSS, JavaScript
+                and React. I enjoy building user-friendly web applications
+                and continuously improving my technical skills.
+            </p>
+        </section>
 
-        <br><br>
+        <section id="skills">
+            <h2>My Skills</h2>
 
-        <button onclick="showMessage()">
-            Click Me
-        </button>
+            <ul class="skills">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>React</li>
+                <li>Java</li>
+                <li>MySQL</li>
+            </ul>
+        </section>
 
-    </section>
+        <section id="projects">
+            <h2>My Projects</h2>
 
-    <script src="script.js"></script>
+            <div class="projects">
+
+                <article class="card">
+                    <h3>Event Management System</h3>
+                    <p>
+                        I developed a Web-Based Event Management System
+                        that helps users manage events through a web
+                        application. Users can add, view, edit and delete
+                        event details. I used React for the frontend,
+                        Spring Boot for the backend and MySQL as the
+                        database, with REST APIs connecting both sides.
+                    </p>
+                    <a href="https://github.com/Harshita12126/event_management_system"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Hand Gesture Recognition</h3>
+                    <p>
+                        My Hand Gesture Recognition project identifies
+                        hand gestures using machine learning. I collected
+                        hand landmark data and used it to train a Random
+                        Forest classification model. The model predicts
+                        gestures based on hand landmarks captured through
+                        a camera.
+                    </p>
+                    <a href="https://github.com/Harshita12126/HandGestureRecognition"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Amazon Clone</h3>
+                    <p>
+                        Developed a frontend clone of the Amazon
+                        e-commerce website using HTML and CSS. It includes
+                        a navigation bar, search bar, product sections
+                        and promotional banners. This project helped me
+                        strengthen my frontend development and webpage
+                        design skills.
+                    </p>
+                    <a href="https://github.com/Harshita12126/Amazon-Cone.git"
+                       target="_blank" rel="noopener noreferrer">
+                        View Project
+                    </a>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+
+                <label for="name">Your Name:</label>
+                <input type="text" id="name"
+                       name="name" placeholder="Enter your name"
+                       required>
+
+                <label for="email">Your Email:</label>
+                <input type="email" id="email"
+                       name="email" placeholder="Enter your email"
+                       required>
+                       <p id="emailError" class="error-message"></p>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                          rows="5"
+                          placeholder="Write your message"
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Personal Portfolio. All Rights Reserved.</p>
+    </footer>
+   <button id="backToTop" type="button" title="Back to Top">⇧</button>
 
 </body>
 </html>
